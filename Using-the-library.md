@@ -5,7 +5,7 @@
     "require": {
        "laravel/framework": "4.2.*",
        ...
-       **"php-common/login-service": "dev-master"**
+       "php-common/login-service": "dev-master"
     },
     "repositories": [
        {
