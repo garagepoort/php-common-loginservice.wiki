@@ -1,6 +1,6 @@
 # Using the library
 
-## Add dependency in your composer.json.
+### Add dependency in your composer.json.
 
     "require": {
        "laravel/framework": "4.2.*",
@@ -13,3 +13,12 @@
          "url": "https://github.com/garagepoort/php-common-loginservice.git"
        }
     ]
+
+### Add the service provider in the app.php file under the providers array
+
+    'providers' => array(
+        'Illuminate\Foundation\Providers\ArtisanServiceProvider',
+        'Illuminate\Auth\AuthServiceProvider',
+        ...
+        
+    ),
