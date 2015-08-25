@@ -20,5 +20,5 @@
         'Illuminate\Foundation\Providers\ArtisanServiceProvider',
         'Illuminate\Auth\AuthServiceProvider',
         ...
-        
+        'com\bendani\phpcommon\loginservice\Providers\LoginServiceProvider'
     ),
