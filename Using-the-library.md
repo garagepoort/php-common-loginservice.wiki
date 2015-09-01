@@ -4,7 +4,7 @@
 
     "require": {
        ...
-       "php-common/login-service": "dev-master"
+       "bendani/php-common/login-service": "dev-master"
     },
     "repositories": [
        {
@@ -17,5 +17,5 @@
 
     'providers' => array(
         ...
-        'com\bendani\phpcommon\loginservice\Providers\LoginServiceProvider'
+        'Bendani\PhpCommon\LoginService\Providers\LoginServiceProvider'
     ),
