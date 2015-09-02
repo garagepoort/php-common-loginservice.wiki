@@ -30,3 +30,11 @@
             @include('bendani/php-common/login-service::login-form')
         </div>
     @stop
+
+### Adding the routes
+*Accessible by all*
+Route::get('login', 'DefaultLoginController@getLoginPage');
+Route::post('login', 'DefaultLoginController@doLogin');
+
+*Accessible after logged in*
+Route::get('logOut', 'DefaultLoginController@logOut');
