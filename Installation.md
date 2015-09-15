@@ -1,6 +1,3 @@
-#Installation
-
-
 ### Add dependency in your composer.json.
 
     "require": {
