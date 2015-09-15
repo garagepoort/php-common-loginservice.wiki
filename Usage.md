@@ -1,5 +1,3 @@
-# Using the library
-
 ### Create your own login page and include the libraries login-form
 
     @extends('main')
